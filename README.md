@@ -6,11 +6,14 @@ This is a practice dataset, not data from a real bank.
 
 ## Dashboard Preview
 
+### Home Page
+![Home page](images/Home_buton.png)
+
 ### Dashboard 1: Customer Profile
-![Customer profile dashboard](images/Dashboard 1.png)
+![Customer profile dashboard](images/Dashboard%201.png)
 
 ### Dashboard 2: Churn Analysis
-![Churn analysis dashboard](images/Dashboard 2.png)
+![Churn analysis dashboard](images/Dashboard%202.png)
 
 ## Objective
 To understand which customers are leaving and what warning signs
